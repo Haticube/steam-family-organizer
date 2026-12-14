@@ -1,0 +1,8 @@
+Steam Family Organizer 0.4.0 | Millennium 3.7.0
+Cerrá Steam con Steam > Salir. Extraé family-organizer en
+C:\Program Files (x86)\Steam\millennium\plugins\
+Reemplazá los archivos de la versión anterior, incluidos .millennium\Dist\index.js y plugin.json.
+Abrí Steam y comprobá que el plugin esté activo. En Biblioteca > Juegos y Software activá Agrupar por biblioteca y desactivá el orden por actividad reciente. Si la vista no cambia, desmarcá y volvé a marcar Agrupar por biblioteca.
+El plugin deja que Steam agrupe los préstamos por la cuenta que informa para cada juego. Los nombres y filtros dependen del cliente. Puede cambiar también la presentación de otras vistas que usen los grupos compartidos. No edita licencias ni crea colecciones personales.
+Alt + Shift + F abre el diagnóstico en la ventana principal. Clic en el panel para cerrarlo. Un grupo Familia (0) vacío es normal si hay grupos individuales.
+Desactivá el plugin y reiniciá Steam para restaurar la vista anterior.
